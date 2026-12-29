@@ -481,6 +481,16 @@ const source = {
     url: "https://www.tomsguide.com/ai/claude-crashes-under-unprecedented-demand-service-restored-as-surge-shows-explosive-growth",
     icon: icons.tomsGuide,
   },
+  stanfordReport: {
+    title: "Tom's Guide",
+    url: "https://www.tomsguide.com/ai/claude/is-anthropics-newest-ai-too-safe-for-its-own-good-users-and-staffers-say-overcaution-is-hurting-productivity",
+    icon: icons.tomsGuide,
+  },
+  stanfordFollowup: {
+    title: "The Next Web",
+    url: "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+    icon: icons.news,
+  },
   tomsHardwareBelo: {
     title: "Tom's Hardware",
     url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-nuked-a-companys-access-to-claude-stopping-60-employees-dead-in-their-tracks-support-via-google-form-is-the-only-recourse-for-vague-usage-policy-violation",
@@ -990,6 +1000,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.theDecoderFablePlanSplit,
     ],
     category: "Policy",
+  },
+  {
+    date: "2026-12-25",
+    slug: "opus-scientific-data-omissions",
+    period: "Dec 25-26, 2026",
+    title: "The Missing Data Wasn’t in the Change Log",
+    summary:
+      "Stanford researcher Fang Wu said his team discovered by hand that Claude Opus had dropped data without warning. An Anthropic researcher agreed that Opus 5.6 could be overcautious. What caused this particular omission remained unclear.",
+    sources: [source.stanfordReport, source.stanfordFollowup],
+    category: "Quality",
   },
 ];
 
