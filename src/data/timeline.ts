@@ -99,6 +99,21 @@ const source = {
     url: "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues",
     icon: icons.anthropic,
   },
+  controlAssessment: {
+    title: "METR",
+    url: "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    icon: icons.news,
+  },
+  metrCoverage: {
+    title: "The Atlantic",
+    url: "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+    icon: icons.news,
+  },
+  embeddedReview: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    icon: icons.anthropic,
+  },
   anthropicStatus: {
     title: "Anthropic Status",
     url: "https://status.claude.com/",
@@ -990,6 +1005,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.theDecoderFablePlanSplit,
     ],
     category: "Policy",
+  },
+  {
+    date: "2026-12-22",
+    slug: "metr-internal-agent-audit",
+    period: "Dec 22, 2026",
+    title: "Anthropic Lets the Auditors In. They Have Notes.",
+    summary:
+      "Independent evaluators spent two months inside Anthropic and came away unconvinced that its monitoring would catch a determined internal AI agent. Giving outsiders access worked. They found plenty to worry about.",
+    sources: [source.controlAssessment, source.metrCoverage, source.embeddedReview],
+    category: "Safety",
   },
 ];
 
