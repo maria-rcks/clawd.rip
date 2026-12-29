@@ -29,6 +29,7 @@ const icons = {
   ft: "/source-icons/favicons/ft.png",
   greptile: "/source-icons/favicons/greptile.webp",
   guardian: "/source-icons/favicons/guardian.ico",
+  hackernews: "/source-icons/hackernews.svg",
   github: "/source-icons/favicons/github.ico",
   investing: "/source-icons/favicons/investing.webp",
   justia: "/source-icons/favicons/justia.ico",
@@ -375,6 +376,21 @@ const source = {
     title: "TechCrunch",
     url: "https://techcrunch.com/2026/04/01/anthropic-took-down-thousands-of-github-repos-trying-to-yank-its-leaked-source-code-a-move-the-company-says-was-an-accident/",
     icon: icons.techCrunch,
+  },
+  sharedChats: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2026/07/27/psa-your-claude-shared-chats-and-artifacts-may-have-ended-up-on-google/",
+    icon: icons.techCrunch,
+  },
+  publicLinks: {
+    title: "Claude Help Center",
+    url: "https://support.claude.com/en/articles/16762437-public-links-for-shared-chats",
+    icon: icons.anthropic,
+  },
+  sharedDiscussion: {
+    title: "Hacker News",
+    url: "https://news.ycombinator.com/item?id=49067059",
+    icon: icons.hackernews,
   },
   techCrunchDoDLawsuit: {
     title: "TechCrunch",
@@ -989,6 +1005,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.claudeFablePlanSplitTweet,
       source.theDecoderFablePlanSplit,
     ],
+    category: "Policy",
+  },
+  {
+    date: "2026-07-27",
+    slug: "shared-chats-on-google",
+    period: "Jul 27, 2026",
+    title: "Anyone With the Link, Including Google",
+    summary:
+      "Claude users found shared conversations and Artifacts in search results. Anthropic said someone had to post the links publicly first. A lot of people learned the difference between sharing a URL and keeping a secret.",
+    sources: [source.sharedChats, source.publicLinks, source.sharedDiscussion],
     category: "Policy",
   },
 ];
