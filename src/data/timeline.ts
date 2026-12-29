@@ -119,6 +119,16 @@ const source = {
     url: "https://www.anthropic.com/transparency/system-trust-reporting",
     icon: icons.anthropic,
   },
+  scalingV3: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+    icon: icons.anthropic,
+  },
+  safetyPledge: {
+    title: "TIME",
+    url: "https://time.com/7380854/exclusive-anthropic-drops-flagship-safety-pledge/",
+    icon: icons.news,
+  },
   claudeDevsAgentSdkCreditThread: {
     title: "ClaudeDevs",
     url: "https://x.com/ClaudeDevs/status/2054610152817619388",
@@ -703,6 +713,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.interconnectsDistillation,
     ],
     category: "Policy",
+  },
+  {
+    date: "2026-02-24",
+    slug: "responsible-scaling-rewrite",
+    period: "Feb 24, 2026",
+    title: "The Safety Pledge Gets a Competition Clause",
+    summary:
+      "Anthropic once promised to put the brakes on training if its safeguards fell behind. Version 3 of its safety policy asked what good hitting the brakes would do if everyone else kept driving.",
+    sources: [source.scalingV3, source.safetyPledge],
+    category: "Safety",
   },
   {
     date: "2026-02-26",
