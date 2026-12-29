@@ -29,6 +29,7 @@ const icons = {
   ft: "/source-icons/favicons/ft.png",
   greptile: "/source-icons/favicons/greptile.webp",
   guardian: "/source-icons/favicons/guardian.ico",
+  hackernews: "/source-icons/hackernews.svg",
   github: "/source-icons/favicons/github.ico",
   investing: "/source-icons/favicons/investing.webp",
   justia: "/source-icons/favicons/justia.ico",
@@ -405,6 +406,21 @@ const source = {
     title: "TechCrunch",
     url: "https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/",
     icon: icons.techCrunch,
+  },
+  weeklyPost: {
+    title: "ClaudeDevs",
+    url: "https://x.com/ClaudeDevs/status/2093742321473065266",
+    icon: icons.x,
+  },
+  weeklyChange: {
+    title: "The Decoder",
+    url: "https://the-decoder.com/anthropics-claude-code-limit-change-is-a-raise-on-paper-but-a-cut-in-practice/",
+    icon: icons.theDecoder,
+  },
+  weeklyDiscussion: {
+    title: "Hacker News",
+    url: "https://news.ycombinator.com/item?id=49491631",
+    icon: icons.hackernews,
   },
   techCrunchWindsurfAccess: {
     title: "TechCrunch",
@@ -989,6 +1005,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.claudeFablePlanSplitTweet,
       source.theDecoderFablePlanSplit,
     ],
+    category: "Policy",
+  },
+  {
+    date: "2026-09-14",
+    slug: "claude-code-weekly-boost",
+    period: "Sep 14, 2026",
+    title: "A 25% Raise That Leaves You With Less Claude",
+    summary:
+      "Claude Code’s permanent weekly allowance went up 25% on September 14. Its temporary 50% boost expired the same day. Anyone comparing Monday with Sunday had about a sixth less room to work.",
+    sources: [source.weeklyPost, source.weeklyChange, source.weeklyDiscussion],
     category: "Policy",
   },
 ];
