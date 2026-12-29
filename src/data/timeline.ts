@@ -305,6 +305,16 @@ const source = {
     url: "https://dockets.justia.com/docket/tennessee/tnmdce/3%3A2023cv01092/96652",
     icon: icons.justia,
   },
+  maxOrder: {
+    title: "U.S. District Court",
+    url: "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_26-cv-05763/pdf/USCOURTS-cand-3_26-cv-05763-1.pdf",
+    icon: icons.news,
+  },
+  maxReporting: {
+    title: "The Decoder",
+    url: "https://the-decoder.com/class-action-lawsuit-accuses-anthropic-of-overselling-claude-subscriptions-with-deceptive-usage-multipliers/",
+    icon: icons.theDecoder,
+  },
   lexOpenClawTranscript: {
     title: "Lex Fridman",
     url: "https://lexfridman.com/peter-steinberger-transcript/",
@@ -990,6 +1000,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.theDecoderFablePlanSplit,
     ],
     category: "Policy",
+  },
+  {
+    date: "2026-11-06",
+    slug: "claude-max-multipliers",
+    period: "Nov 6, 2026",
+    title: "How Long Is 20x? About Five Hours",
+    summary:
+      "Two Max subscribers sued over what 5x and 20x meant. Anthropic pointed to a per-session explanation. A federal judge pointed out that a customer could pay for the plan without ever seeing it.",
+    sources: [source.maxOrder, source.maxReporting],
+    category: "Legal",
   },
 ];
 
