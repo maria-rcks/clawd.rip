@@ -17,6 +17,7 @@ export type TimelineEvent = {
 const icons = {
   anthropic: "/source-icons/anthropic.svg",
   ap: "/source-icons/favicons/ap.avif",
+  authorsGuild: "/source-icons/favicons/authorsGuild.webp",
   axios: "/source-icons/favicons/axios.ico",
   cnbc: "/source-icons/favicons/cnbc.png",
   businessInsider: "/source-icons/favicons/businessInsider.png",
@@ -178,6 +179,21 @@ const source = {
     title: "Authors Guild",
     url: "https://authorsguild.org/advocacy/artificial-intelligence/what-authors-need-to-know-about-the-anthropic-settlement/",
     icon: "/source-icons/favicons/authorsGuild.webp",
+  },
+  bartzApproval: {
+    title: "Authors Guild",
+    url: "https://authorsguild.org/news/court-grants-final-approval-anthropic-copyright-settlement/",
+    icon: icons.authorsGuild,
+  },
+  bartzRuling: {
+    title: "AP",
+    url: "https://apnews.com/article/74b140444023898aeba8579b6e9f0d63",
+    icon: icons.ap,
+  },
+  bartzPayments: {
+    title: "Authors Guild",
+    url: "https://authorsguild.org/news/anthropic-settlement-update-next-payments-december-14/",
+    icon: icons.authorsGuild,
   },
 
   axiosNoKillSwitch: {
@@ -990,6 +1006,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.theDecoderFablePlanSplit,
     ],
     category: "Policy",
+  },
+  {
+    date: "2026-07-20",
+    slug: "bartz-final-approval",
+    period: "Jul 20, 2026",
+    title: "The $1.5 Billion Book Deal Gets Its Final Stamp",
+    summary:
+      "Authors finally got court approval for the settlement over Anthropic’s pirated library. The judge also had a few edits for the lawyers, starting with nearly $86 million off their revised fee request.",
+    sources: [source.bartzApproval, source.bartzRuling, source.bartzPayments],
+    category: "Legal",
   },
 ];
 
