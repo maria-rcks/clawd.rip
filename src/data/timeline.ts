@@ -89,6 +89,11 @@ const source = {
     url: "https://www.anthropic.com/news/redeploying-fable-5",
     icon: icons.anthropic,
   },
+  pretrainingPolicy: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    icon: icons.anthropic,
+  },
   anthropicEspionage: {
     title: "Anthropic",
     url: "https://www.anthropic.com/news/disrupting-AI-espionage",
@@ -324,6 +329,21 @@ const source = {
     title: "Interconnects",
     url: "https://www.interconnects.ai/p/claude-fable-5-and-new-ai-safety",
     icon: "/source-icons/favicons/interconnects.webp",
+  },
+  pretrainingPress: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    icon: icons.techCrunch,
+  },
+  opusLaunch: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    icon: icons.anthropic,
+  },
+  mitnc: {
+    title: "GitHub",
+    url: "https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE",
+    icon: icons.github,
   },
   reutersHallucination: {
     title: "Reuters",
@@ -989,6 +1009,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.claudeFablePlanSplitTweet,
       source.theDecoderFablePlanSplit,
     ],
+    category: "Policy",
+  },
+  {
+    date: "2026-12-18",
+    slug: "opus-pretraining-restrictions",
+    period: "Dec 18-21, 2026",
+    title: "Claude Can Help Build the Next Claude",
+    summary:
+      "Anthropic announced a block on pretraining research in the next public Opus. The models its own researchers use got an exemption. Developers answered with a software license that specifically excluded Anthropic.",
+    sources: [source.pretrainingPolicy, source.pretrainingPress, source.opusLaunch, source.mitnc],
     category: "Policy",
   },
 ];
