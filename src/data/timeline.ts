@@ -169,6 +169,21 @@ const source = {
     url: "https://apnews.com/article/reddit-sues-ai-company-anthropic-claude-chatbot-f5ea042beb253a3f05a091e70531692d",
     icon: icons.ap,
   },
+  fourStates: {
+    title: "Rhode Island AG",
+    url: "https://riag.ri.gov/media/9586/download",
+    icon: icons.news,
+  },
+  statesCoverage: {
+    title: "AP",
+    url: "https://apnews.com/article/c04a27399f3094ae1889776549b9e252",
+    icon: icons.ap,
+  },
+  sharmaStatement: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    icon: icons.techCrunch,
+  },
   apSettlement: {
     title: "AP",
     url: "https://apnews.com/article/9643064e847a5e88ef6ee8b620b3a44c",
@@ -990,6 +1005,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.theDecoderFablePlanSplit,
     ],
     category: "Policy",
+  },
+  {
+    date: "2026-12-16",
+    slug: "four-states-ai-lawsuit",
+    period: "Dec 16, 2026",
+    title: "Four States Want Someone Else to Sign Off on Claude",
+    summary:
+      "Four attorneys general sued Anthropic and eight other AI companies over who gets to decide when a powerful model is safe to release. A former Anthropic researcher raised a pointed question about what happened eight days before Opus 4 shipped.",
+    sources: [source.fourStates, source.statesCoverage, source.sharmaStatement],
+    category: "Legal",
   },
 ];
 
