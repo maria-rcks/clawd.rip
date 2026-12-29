@@ -501,6 +501,21 @@ const source = {
     url: "https://www.wired.com/story/anthropic-revokes-openais-access-to-claude/",
     icon: icons.wired,
   },
+  finchHelp: {
+    title: "Claude Help Center",
+    url: "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    icon: icons.anthropic,
+  },
+  finchAxios: {
+    title: "Axios",
+    url: "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+    icon: icons.axios,
+  },
+  finchPress: {
+    title: "Tom's Hardware",
+    url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+    icon: icons.tomsHardware,
+  },
 } satisfies Record<string, TimelineSource>;
 
 export const timelineEvents: TimelineEvent[] = [
@@ -989,6 +1004,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.claudeFablePlanSplitTweet,
       source.theDecoderFablePlanSplit,
     ],
+    category: "Policy",
+  },
+  {
+    date: "2026-12-27",
+    slug: "umber-finch",
+    period: "Dec 27-29, 2026",
+    title: "Claude Desktop’s Secret Guest, Umber Finch",
+    summary:
+      "Claude Desktop quietly checked some users’ devices for hardware identifiers, security settings and VPN use. Users called it spyware. Anthropic called it a fraud test, switched it off and acknowledged that the code could do more than the test required.",
+    sources: [source.finchHelp, source.finchAxios, source.finchPress],
     category: "Policy",
   },
 ];
