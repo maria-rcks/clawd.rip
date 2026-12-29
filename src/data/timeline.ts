@@ -486,6 +486,16 @@ const source = {
     url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-nuked-a-companys-access-to-claude-stopping-60-employees-dead-in-their-tracks-support-via-google-form-is-the-only-recourse-for-vague-usage-policy-violation",
     icon: icons.tomsHardware,
   },
+  codeTracker: {
+    title: "Ars Technica",
+    url: "https://arstechnica.com/tech-policy/2026/07/anthropic-outed-for-claude-tracker-that-secretly-monitored-chinese-users/",
+    icon: icons.news,
+  },
+  alibabaBan: {
+    title: "Tom's Hardware",
+    url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibaba-bans-anthropics-claude-code-after-an-alleged-hidden-china-detection-backdoor-is-uncovered-employees-told-to-switch-to-qoder-as-the-rift-between-the-firms-widens",
+    icon: icons.tomsHardware,
+  },
   ventureBeatHarness: {
     title: "VentureBeat",
     url: "https://venturebeat.com/technology/anthropic-cracks-down-on-unauthorized-claude-usage-by-third-party-harnesses/",
@@ -959,6 +969,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.theDecoderFableReturn,
       source.theDecoderGpt2Mythos,
     ],
+    category: "Policy",
+  },
+  {
+    date: "2026-07-01",
+    slug: "claude-code-hidden-tracker",
+    period: "Jul 1, 2026",
+    title: "Claude Code Slips a Location Check Into the Prompt",
+    summary:
+      "Developers found tiny changes in Claude Code requests that could flag signs of use from China. Anthropic said it was looking for resellers and model copying. Users had to look inside their coding assistant to find out.",
+    sources: [source.codeTracker, source.alibabaBan],
     category: "Policy",
   },
   {
