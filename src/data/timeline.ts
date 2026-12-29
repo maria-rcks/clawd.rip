@@ -29,6 +29,7 @@ const icons = {
   ft: "/source-icons/favicons/ft.png",
   greptile: "/source-icons/favicons/greptile.webp",
   guardian: "/source-icons/favicons/guardian.ico",
+  hackernews: "/source-icons/hackernews.svg",
   github: "/source-icons/favicons/github.ico",
   investing: "/source-icons/favicons/investing.webp",
   justia: "/source-icons/favicons/justia.ico",
@@ -123,6 +124,26 @@ const source = {
     title: "ClaudeDevs",
     url: "https://x.com/ClaudeDevs/status/2054610152817619388",
     icon: icons.x,
+  },
+  autoChange: {
+    title: "Claude",
+    url: "https://claude.com/changelog/claude-code-auto-mode-default",
+    icon: icons.anthropic,
+  },
+  autoDefault: {
+    title: "Claude",
+    url: "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
+    icon: icons.anthropic,
+  },
+  autoPress: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2026/08/09/anthropic-is-turning-claude-codes-auto-mode-on-by-default/",
+    icon: icons.techCrunch,
+  },
+  autoReaction: {
+    title: "Hacker News",
+    url: "https://news.ycombinator.com/item?id=49240671",
+    icon: icons.hackernews,
   },
   claudeHelpAgentSdkPlanCredit: {
     title: "Claude Help Center",
@@ -989,6 +1010,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.claudeFablePlanSplitTweet,
       source.theDecoderFablePlanSplit,
     ],
+    category: "Policy",
+  },
+  {
+    date: "2026-08-14",
+    slug: "auto-mode-default",
+    period: "Aug 14, 2026",
+    title: "Claude Code Takes Over the Yes Button",
+    summary:
+      "New Claude Code sessions on Pro, Max and Team switched to automatic permission checks by default. That saved a lot of clicks, including the click some developers used to catch Claude working on the wrong thing.",
+    sources: [source.autoChange, source.autoDefault, source.autoPress, source.autoReaction],
     category: "Policy",
   },
 ];
