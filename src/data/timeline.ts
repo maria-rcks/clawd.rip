@@ -59,6 +59,11 @@ const source = {
     url: "https://www.anthropic.com/engineering/april-23-postmortem",
     icon: icons.anthropic,
   },
+  speedLimit: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/news/piloting-a-speed-limit",
+    icon: icons.anthropic,
+  },
   anthropicAugustMisuse: {
     title: "Anthropic",
     url: "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
@@ -414,6 +419,16 @@ const source = {
   techCrunchWindsurfKaplan: {
     title: "TechCrunch",
     url: "https://techcrunch.com/2025/06/05/anthropic-co-founder-on-cutting-access-to-windsurf-it-would-be-odd-for-us-to-sell-claude-to-openai/",
+    icon: icons.techCrunch,
+  },
+  coxon: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2026/09/09/gambling-with-our-lives-anthropic-researcher-quits-warns-against-self-improving-ai/",
+    icon: icons.techCrunch,
+  },
+  resignations: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     icon: icons.techCrunch,
   },
   theVergeClaudeBot: {
@@ -990,6 +1005,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.theDecoderFablePlanSplit,
     ],
     category: "Policy",
+  },
+  {
+    date: "2026-09-09",
+    slug: "researchers-quit-over-ai-race",
+    period: "Sep 9, 2026",
+    title: "The Safety Researchers Start Writing Exit Letters",
+    summary:
+      "After Joe Benton left for an outside evaluator, Jacob Coxon went public with his reason for leaving Anthropic. He didn’t want a private lab deciding when to let AI take over the job of building better AI.",
+    sources: [source.coxon, source.resignations, source.speedLimit],
+    category: "Safety",
   },
 ];
 
