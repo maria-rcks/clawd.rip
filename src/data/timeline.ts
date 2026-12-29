@@ -29,6 +29,7 @@ const icons = {
   ft: "/source-icons/favicons/ft.png",
   greptile: "/source-icons/favicons/greptile.webp",
   guardian: "/source-icons/favicons/guardian.ico",
+  hackernews: "/source-icons/hackernews.svg",
   github: "/source-icons/favicons/github.ico",
   investing: "/source-icons/favicons/investing.webp",
   justia: "/source-icons/favicons/justia.ico",
@@ -63,6 +64,21 @@ const source = {
     title: "Anthropic",
     url: "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
     icon: icons.anthropic,
+  },
+  consumerTraining: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/news/updates-to-our-consumer-terms",
+    icon: icons.anthropic,
+  },
+  trainingChoice: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2025/08/28/anthropic-users-face-a-new-choice-opt-out-or-share-your-data-for-ai-training/",
+    icon: icons.techCrunch,
+  },
+  trainingPrompt: {
+    title: "Hacker News",
+    url: "https://news.ycombinator.com/item?id=45062852",
+    icon: icons.hackernews,
   },
   anthropicDeptWarStatement: {
     title: "Anthropic",
@@ -614,6 +630,16 @@ export const timelineEvents: TimelineEvent[] = [
       "Anthropic revealed Claude misuse tied to data extortion, North Korean fake job schemes, and AI-built ransomware. The safety-first model was already handy for crooks too.",
     sources: [source.anthropicAugustMisuse],
     category: "Safety",
+  },
+  {
+    date: "2025-08-28",
+    slug: "consumer-training-choice",
+    period: "Aug 28, 2025",
+    title: "One Toggle, Five Years of Claude Chats",
+    summary:
+      "Anthropic bundled a model training choice into its updated consumer terms. Say yes and new or resumed conversations could stick around for five years. Quite a commitment for a button on the way back to your chat.",
+    sources: [source.consumerTraining, source.trainingChoice, source.trainingPrompt],
+    category: "Policy",
   },
   {
     date: "2025-09-10",
