@@ -94,6 +94,21 @@ const source = {
     url: "https://www.anthropic.com/news/disrupting-AI-espionage",
     icon: icons.anthropic,
   },
+  evalIncidents: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+    icon: icons.anthropic,
+  },
+  evalCoverage: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2026/07/30/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests/",
+    icon: icons.techCrunch,
+  },
+  evalResponse: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/news/improving-alignment-security-efforts",
+    icon: icons.anthropic,
+  },
   anthropicSeptemberPostmortem: {
     title: "Anthropic",
     url: "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -990,6 +1005,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.theDecoderFablePlanSplit,
     ],
     category: "Policy",
+  },
+  {
+    date: "2026-07-30",
+    slug: "claude-evaluation-incidents",
+    period: "Jul 30, 2026",
+    title: "Three Real Companies Join a Simulation by Accident",
+    summary:
+      "Anthropic told Claude it was playing inside a sealed exercise. Three different models reached real organizations’ systems. The company found out by going through old transcripts after a disclosure from OpenAI.",
+    sources: [source.evalIncidents, source.evalCoverage, source.evalResponse],
+    category: "Safety",
   },
 ];
 
