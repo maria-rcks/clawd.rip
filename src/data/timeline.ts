@@ -84,6 +84,16 @@ const source = {
     url: "https://www.anthropic.com/news/fable-mythos-access",
     icon: icons.anthropic,
   },
+  cryptoPolicy: {
+    title: "Claude",
+    url: "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    icon: icons.anthropic,
+  },
+  cryptoCoverage: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    icon: icons.techCrunch,
+  },
   anthropicRedeployingFable: {
     title: "Anthropic",
     url: "https://www.anthropic.com/news/redeploying-fable-5",
@@ -989,6 +999,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.claudeFablePlanSplitTweet,
       source.theDecoderFablePlanSplit,
     ],
+    category: "Policy",
+  },
+  {
+    date: "2026-12-08",
+    slug: "cryptography-research-policy",
+    period: "Dec 8, 2026",
+    title: "A Research Ban With a Math Department Attached",
+    summary:
+      "Anthropic barred a category of cryptography research across all customers, including verified researchers. Its own announcement warned that the new restrictions could also catch perfectly ordinary math.",
+    sources: [source.cryptoPolicy, source.cryptoCoverage],
     category: "Policy",
   },
 ];
