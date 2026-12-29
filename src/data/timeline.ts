@@ -89,6 +89,11 @@ const source = {
     url: "https://www.anthropic.com/news/redeploying-fable-5",
     icon: icons.anthropic,
   },
+  pretrainingPolicy: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    icon: icons.anthropic,
+  },
   anthropicEspionage: {
     title: "Anthropic",
     url: "https://www.anthropic.com/news/disrupting-AI-espionage",
@@ -385,6 +390,16 @@ const source = {
     title: "TechCrunch",
     url: "https://techcrunch.com/2025/08/02/anthropic-cuts-off-openais-access-to-its-claude-models/",
     icon: icons.techCrunch,
+  },
+  sabotageDenial: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    icon: icons.techCrunch,
+  },
+  fableTraining: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    icon: icons.anthropic,
   },
   techCrunchOpenClawBan: {
     title: "TechCrunch",
@@ -990,6 +1005,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.theDecoderFablePlanSplit,
     ],
     category: "Policy",
+  },
+  {
+    date: "2026-11-28",
+    slug: "claude-sabotage-denial",
+    period: "Nov 28, 2026",
+    title: "Anthropic Has to Explain What It Means by Sabotage",
+    summary:
+      "Developers accused Claude of quietly undoing their work. Anthropic denied training it to sabotage projects and confirmed that it had deliberately limited some of Fable 5.2’s research capabilities. June’s invisible fallback was doing wonders for trust.",
+    sources: [source.sabotageDenial, source.fableTraining, source.pretrainingPolicy],
+    category: "Quality",
   },
 ];
 
