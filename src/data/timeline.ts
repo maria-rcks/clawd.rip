@@ -29,6 +29,7 @@ const icons = {
   ft: "/source-icons/favicons/ft.png",
   greptile: "/source-icons/favicons/greptile.webp",
   guardian: "/source-icons/favicons/guardian.ico",
+  hackernews: "/source-icons/hackernews.svg",
   github: "/source-icons/favicons/github.ico",
   investing: "/source-icons/favicons/investing.webp",
   justia: "/source-icons/favicons/justia.ico",
@@ -148,6 +149,21 @@ const source = {
     title: "Claude Help Center",
     url: "https://support.claude.com/en/articles/15424964-claude-fable-5-on-your-plan",
     icon: icons.anthropic,
+  },
+  idVerification: {
+    title: "Claude Help Center",
+    url: "https://support.claude.com/en/articles/14328960-identity-verification-on-claude",
+    icon: icons.anthropic,
+  },
+  idAppeals: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2026/06/22/anthropic-says-claude-may-want-to-see-your-id/",
+    icon: icons.techCrunch,
+  },
+  idSignup: {
+    title: "Hacker News",
+    url: "https://news.ycombinator.com/item?id=50356209",
+    icon: icons.hackernews,
   },
   claudeHelpFableCredits: {
     title: "Claude Help Center",
@@ -945,6 +961,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.forbesFableBan,
       source.theDecoderGpt2Mythos,
     ],
+    category: "Policy",
+  },
+  {
+    date: "2026-06-22",
+    slug: "claude-identity-checks",
+    period: "Jun 22, 2026",
+    title: "Claude May Need to See Some ID",
+    summary:
+      "Anthropic pitched identity checks as a way to appeal a fraud flag. For some users, getting back to a chatbot now meant finding a government ID and possibly taking a live selfie for a second company.",
+    sources: [source.idVerification, source.idAppeals, source.idSignup],
     category: "Policy",
   },
   {
