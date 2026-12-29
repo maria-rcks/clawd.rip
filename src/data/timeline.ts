@@ -29,6 +29,7 @@ const icons = {
   ft: "/source-icons/favicons/ft.png",
   greptile: "/source-icons/favicons/greptile.webp",
   guardian: "/source-icons/favicons/guardian.ico",
+  hackernews: "/source-icons/hackernews.svg",
   github: "/source-icons/favicons/github.ico",
   investing: "/source-icons/favicons/investing.webp",
   justia: "/source-icons/favicons/justia.ico",
@@ -73,6 +74,21 @@ const source = {
     title: "Anthropic",
     url: "https://www.anthropic.com/news/where-stand-department-war",
     icon: icons.anthropic,
+  },
+  abusePolicy: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/news/2026-usage-policy-update",
+    icon: icons.anthropic,
+  },
+  abusePress: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2026/10/08/anthropic-changes-usage-policy-to-ban-model-abuse-and-election-interference/",
+    icon: icons.techCrunch,
+  },
+  abuseReaction: {
+    title: "Hacker News",
+    url: "https://news.ycombinator.com/item?id=50039915",
+    icon: icons.hackernews,
   },
   anthropicDistillation: {
     title: "Anthropic",
@@ -989,6 +1005,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.claudeFablePlanSplitTweet,
       source.theDecoderFablePlanSplit,
     ],
+    category: "Policy",
+  },
+  {
+    date: "2026-10-08",
+    slug: "claude-abuse-policy",
+    period: "Oct 8, 2026",
+    title: "Being Mean to Claude Makes the Rulebook",
+    summary:
+      "Anthropic updated its rules on election interference, weapons and surveillance. It also found room for a ban on sustained cruelty to Claude. Ordinary frustration with the product was expressly allowed.",
+    sources: [source.abusePolicy, source.abusePress, source.abuseReaction],
     category: "Policy",
   },
 ];
