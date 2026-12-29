@@ -59,6 +59,11 @@ const source = {
     url: "https://www.anthropic.com/engineering/april-23-postmortem",
     icon: icons.anthropic,
   },
+  speedLimit: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/news/piloting-a-speed-limit",
+    icon: icons.anthropic,
+  },
   anthropicAugustMisuse: {
     title: "Anthropic",
     url: "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
@@ -268,6 +273,16 @@ const source = {
   guardianSourceLeak: {
     title: "The Guardian",
     url: "https://www.theguardian.com/technology/2026/apr/01/anthropic-claudes-code-leaks-ai",
+    icon: icons.guardian,
+  },
+  callender: {
+    title: "Mission Local",
+    url: "https://missionlocal.org/2026/12/elliot-callender-anthropic-ai-safety-hunger-strike/",
+    icon: icons.news,
+  },
+  callenderInterview: {
+    title: "The Guardian",
+    url: "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
     icon: icons.guardian,
   },
   githubAmdRegression: {
@@ -990,6 +1005,16 @@ export const timelineEvents: TimelineEvent[] = [
       source.theDecoderFablePlanSplit,
     ],
     category: "Policy",
+  },
+  {
+    date: "2026-11-23",
+    slug: "anthropic-hunger-strike",
+    period: "Nov 23 - Dec 18, 2026",
+    title: "25 Days Outside Anthropic",
+    summary:
+      "Elliot Callender began a hunger strike outside Anthropic’s San Francisco office over the use of AI to build more capable AI. He ended it in December without securing the commitment he sought.",
+    sources: [source.callender, source.callenderInterview, source.speedLimit],
+    category: "Safety",
   },
 ];
 
