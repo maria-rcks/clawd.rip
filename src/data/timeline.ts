@@ -29,6 +29,7 @@ const icons = {
   ft: "/source-icons/favicons/ft.png",
   greptile: "/source-icons/favicons/greptile.webp",
   guardian: "/source-icons/favicons/guardian.ico",
+  hackernews: "/source-icons/hackernews.svg",
   github: "/source-icons/favicons/github.ico",
   investing: "/source-icons/favicons/investing.webp",
   justia: "/source-icons/favicons/justia.ico",
@@ -78,6 +79,26 @@ const source = {
     title: "Anthropic",
     url: "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
     icon: icons.anthropic,
+  },
+  watermark: {
+    title: "Anthropic",
+    url: "https://www.anthropic.com/news/claude-text-watermark",
+    icon: icons.anthropic,
+  },
+  watermarkHelp: {
+    title: "Claude Help Center",
+    url: "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content",
+    icon: icons.anthropic,
+  },
+  watermarkBacklash: {
+    title: "TechCrunch",
+    url: "https://techcrunch.com/2026/08/12/some-claude-users-are-mad-that-anthropics-new-watermarks-will-catch-them-cheating-at-their-jobs-classes/",
+    icon: icons.techCrunch,
+  },
+  watermarkReaction: {
+    title: "Hacker News",
+    url: "https://news.ycombinator.com/item?id=49250569",
+    icon: icons.hackernews,
   },
   anthropicFableMythosAccess: {
     title: "Anthropic",
@@ -988,6 +1009,21 @@ export const timelineEvents: TimelineEvent[] = [
       source.claudeHelpFableCredits,
       source.claudeFablePlanSplitTweet,
       source.theDecoderFablePlanSplit,
+    ],
+    category: "Policy",
+  },
+  {
+    date: "2026-08-12",
+    slug: "claude-text-watermarks",
+    period: "Aug 12-14, 2026",
+    title: "Claude Starts Signing Your Homework",
+    summary:
+      "Anthropic announced invisible watermarks for Claude’s prose. Writers wanted to know what would happen to a paragraph they had only asked Claude to proofread. Programmers had the same question about code.",
+    sources: [
+      source.watermark,
+      source.watermarkHelp,
+      source.watermarkBacklash,
+      source.watermarkReaction,
     ],
     category: "Policy",
   },
